@@ -1,0 +1,3 @@
+- **AWS Equivalent:** AWS IAM Identity Center (formerly AWS SSO)
+- **Azure Equivalent:** Microsoft Entra ID (formerly Azure Active Directory)
+- **GCP Equivalent:** Google Cloud Identity / Workforce Identity Federation [[1]

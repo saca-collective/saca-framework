@@ -1,5 +1,4 @@
 Resiliency is the ability of a system to absorb and adapt to disruptions while continuing to function.
-
 ## Description
 
 Resiliency focuses on how a system behaves under stress or failure. Rather than avoiding failure entirely, a resilient system anticipates it and adapts accordingly. It degrades gracefully, isolates faults, and recovers without cascading collapse. Resiliency is about *continuity under adversity*, ensuring that disruptions do not escalate into systemic outages. It often involves redundancy, fault isolation, and adaptive control mechanisms.
