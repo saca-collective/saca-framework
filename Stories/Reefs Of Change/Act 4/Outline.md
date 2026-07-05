@@ -78,6 +78,10 @@ I am also what you take.
 
 I am the net that tightens and the hand that pulls it.
 
+I am the hunger that justifies it.
+
+The economy that requires it.
+
 I am the boat that cuts across the surface and the wake that unsettles what lies beneath.
 
 I am the plastic that drifts without intention and the body that cannot refuse it.
